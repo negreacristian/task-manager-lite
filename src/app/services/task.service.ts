@@ -16,6 +16,7 @@ export class TaskService {
       description,
       status
     };
-    this._tasks.next([...this._tasks.value, newTask]);
+    this._tasks.next([newTask, ...this._tasks.value]);
+
   }
 }
