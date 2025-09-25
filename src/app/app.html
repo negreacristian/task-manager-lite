@@ -1,6 +1,6 @@
 <h1>Task Manager Lite</h1>
-<nav>
-  <a routerLink="/tasks">Lista taskuri</a> |
-  <a routerLink="/add-task">Adauga task</a>
-</nav>
+<div style="margin-top:8px">
+  <button type="button" [routerLink]="['/tasks']">Lista taskuri</button>
+  <button type="button" [routerLink]="['/add-task']">Adauga task</button>
+</div>
 <router-outlet></router-outlet>
