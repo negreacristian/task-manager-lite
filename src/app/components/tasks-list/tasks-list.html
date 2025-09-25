@@ -1,4 +1,9 @@
-<section>
-  <h2>Lista taskuri</h2>
-  <p>Componenta este creata.</p>
-</section>
+<h2>Lista taskuri</h2>
+
+<ul>
+  <li *ngFor="let t of (tasks$ | async)">
+    <strong>{{ t.title }}</strong> - {{ t.description }} ({{ t.status }})
+  </li>
+</ul>
+
+<p *ngIf="(tasks$ | async)?.length === 0">Nu exista taskuri.</p>

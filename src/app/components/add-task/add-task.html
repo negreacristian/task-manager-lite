@@ -1,4 +1,24 @@
-<section>
-  <h2>Adauga task</h2>
-  <p>Componenta este creata. </p>
-</section>
+<h2>Adauga task</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <label>
+    Titlu 
+    <input type="text" formControlName="title">
+  </label>
+
+  <label>
+    Descriere
+    <input type="text" formControlName="description">
+  </label>
+
+  <label>
+    Status
+    <select formControlName="status">
+      <option value="pending">pending</option>
+      <option value="in progress">in progress</option>
+      <option value="done">done</option>
+    </select>
+  </label>
+
+  <button type="submit">Adauga</button>
+</form>
